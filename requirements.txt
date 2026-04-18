@@ -1,0 +1,6 @@
+streamlit
+groq
+python-dotenv
+PyPDF2
+streamlit-mic-recorder
+#python=3.13
